@@ -1,0 +1,364 @@
+{
+  "folders": [
+    {
+      "id": "folder-math",
+      "name": "Mathematics & Calculus",
+      "subject": "Mathematics",
+      "color": "#4f46e5",
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "folder-phy",
+      "name": "Physics — Mechanics",
+      "subject": "Physics",
+      "color": "#0891b2",
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "folder-cs",
+      "name": "Computer Science & OS",
+      "subject": "Computer Science",
+      "color": "#059669",
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-quad",
+      "folderId": "folder-math",
+      "title": "Quadratic Equations & Discriminant Rules",
+      "kind": "notepad",
+      "tags": [
+        "quadratic",
+        "discriminant",
+        "algebra"
+      ],
+      "content": "Standard Quadratic Form:\n- Written as ax² + bx + c = 0 where a ≠ 0.\n- The coefficients a, b, and c determine the shape and roots of the parabola.\n\nDiscriminant (Δ = b² - 4ac):\n- If Δ > 0: The equation has two distinct real roots.\n- If Δ = 0: The equation has one repeated real root (-b / 2a).\n- If Δ < 0: The equation has complex conjugate roots.\n\nQuadratic Formula:\n- x = (-b ± √(b² - 4ac)) / (2a)\n- Always verify both roots by substituting back into the original equation.",
+      "createdAt": "2026-12-03T15:46:52.486Z",
+      "updatedAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "note-newton",
+      "folderId": "folder-phy",
+      "title": "Newton's Laws of Motion — Class Summary",
+      "kind": "notepad",
+      "tags": [
+        "newton",
+        "inertia",
+        "force",
+        "mechanics"
+      ],
+      "content": "First Law (Inertia):\n- A body stays at rest or moves at constant velocity unless a net external force acts on it.\n- Mass measures how strongly an object resists acceleration.\n\nSecond Law (F = m × a):\n- Net force equals mass multiplied by acceleration (measured in Newtons, N).\n- Acceleration is always in the same direction as the net force.\n\nThird Law (Action & Reaction):\n- Every action force has an equal and opposite reaction force.\n- Action and reaction act on two different objects, so they never cancel on a single object.",
+      "createdAt": "2026-12-03T15:46:52.486Z",
+      "updatedAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "note-deadlock",
+      "folderId": "folder-cs",
+      "title": "Deadlocks & Coffman Conditions (OS Unit 3)",
+      "kind": "notepad",
+      "tags": [
+        "deadlock",
+        "operating system",
+        "coffman",
+        "os"
+      ],
+      "content": "What is a Deadlock?:\n- A blocking state where two or more processes wait forever for resources held by each other.\n\nFour Coffman Necessary Conditions:\n- Mutual Exclusion: At least one resource is non-shareable.\n- Hold and Wait: A process holds one resource while waiting for another.\n- No Preemption: Resources cannot be forcibly taken from a holding process.\n- Circular Wait: A closed cycle of processes exists, each waiting on the next.\n\nPrevention Strategies:\n- Enforce a global lock acquisition order to break Circular Wait.\n- Use Banker's Algorithm to check safe states before allocating resources.",
+      "createdAt": "2026-12-03T15:46:52.486Z",
+      "updatedAt": "2026-12-03T15:46:52.486Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "msg-welcome",
+      "role": "assistant",
+      "text": "Welcome to ScholarLoop Doubt Solver!",
+      "folderScopeId": "all",
+      "preferredMode": "auto",
+      "createdAt": "2026-12-03T15:46:52.486Z",
+      "response": {
+        "mode": "theory",
+        "headline": "How Your Dual-Mode Doubt Solver Works",
+        "summary": "Ask any math numerical or theory concept below—answers automatically adapt to the clearest study format.",
+        "sections": [
+          {
+            "subheading": "For Sums & Numericals (Step-by-Step)",
+            "points": [
+              "Type equations like \"2x + 5 = 17\", \"x^2 - 5x + 6 = 0\", \"derivative of 3x^2 + 4x\", or \"15% of 240\".",
+              "Every step is broken down cleanly with explanations and symbolically verified."
+            ]
+          },
+          {
+            "subheading": "For Theory Doubts (Subheadings + Neat Points)",
+            "points": [
+              "Ask concepts like \"Explain Deadlocks\" or \"Newton's Laws of Motion\".",
+              "Select a specific folder to get answers grounded directly in your saved class notes."
+            ]
+          }
+        ],
+        "keyTakeaway": "Try asking a sum or theory question using the quick chips below!",
+        "citations": [],
+        "sourceEngine": "note-rag-local"
+      }
+    },
+    {
+      "id": "u-1796313370110",
+      "role": "user",
+      "text": "what is quantum computing",
+      "folderScopeId": "all",
+      "preferredMode": "auto",
+      "createdAt": "2026-12-03T15:56:10.110Z"
+    },
+    {
+      "id": "a-1796313370121",
+      "role": "assistant",
+      "text": "Quantum computing",
+      "folderScopeId": "all",
+      "preferredMode": "auto",
+      "response": {
+        "mode": "theory",
+        "headline": "Quantum computing",
+        "summary": "Organized into student-friendly subheadings. Save notes on this topic in a folder for syllabus-exact answers!",
+        "sections": [
+          {
+            "subheading": "1. Core Definition & Purpose",
+            "points": [
+              "\"Quantum computing\" refers to the foundational concept or mechanism asked in your doubt.",
+              "Start by identifying the main inputs, components, or conditions involved in how it works."
+            ]
+          },
+          {
+            "subheading": "2. Key Principles to Remember",
+            "points": [
+              "Break the concept into cause → mechanism → outcome so it is easy to recall in exams.",
+              "Contrast it with closely related terms to avoid confusion in MCQs."
+            ]
+          },
+          {
+            "subheading": "3. Next Best Study Action",
+            "points": [
+              "Upload or paste your textbook/class notes for this chapter into a Notes Folder.",
+              "Re-ask this doubt with that folder selected—or connect a Gemini/OpenAI key in Settings for full generative answers."
+            ]
+          }
+        ],
+        "keyTakeaway": "Upload your class notes on this topic to get answers grounded word-for-word in your syllabus.",
+        "citations": [],
+        "sourceEngine": "note-rag-local"
+      },
+      "createdAt": "2026-12-03T15:56:10.120Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Revise Quadratic Equations & Solve 5 Sums",
+      "subject": "Mathematics",
+      "folderId": "folder-math",
+      "scheduledDate": "2026-12-03",
+      "scheduledTime": "17:00",
+      "lastDate": "2026-12-03",
+      "durationMinutes": 25,
+      "loggedMinutes": 10,
+      "priority": "high",
+      "completed": true,
+      "source": "manual",
+      "checklist": [
+        {
+          "id": "chk-1",
+          "label": "Review discriminant conditions (Δ > 0, = 0, < 0)",
+          "done": true
+        },
+        {
+          "id": "chk-2",
+          "label": "Solve x² - 5x + 6 = 0 step-by-step in Doubt Solver",
+          "done": true
+        },
+        {
+          "id": "chk-3",
+          "label": "Complete 25-min focus timer block",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "task-2",
+      "title": "OS Unit 3 — Deadlocks Revision & Mock Check",
+      "subject": "Computer Science",
+      "folderId": "folder-cs",
+      "scheduledDate": "2026-12-04",
+      "scheduledTime": "19:00",
+      "lastDate": "2026-12-05",
+      "durationMinutes": 35,
+      "loggedMinutes": 0,
+      "priority": "high",
+      "completed": true,
+      "source": "manual",
+      "checklist": [
+        {
+          "id": "chk-4",
+          "label": "Memorize all 4 Coffman conditions",
+          "done": true
+        },
+        {
+          "id": "chk-5",
+          "label": "Write a 3-question mini test in Test Center",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    },
+    {
+      "id": "task-3",
+      "title": "Physics Lab Prep: Newton's Laws Numericals",
+      "subject": "Physics",
+      "folderId": "folder-phy",
+      "scheduledDate": "2026-12-05",
+      "scheduledTime": "16:30",
+      "lastDate": "2026-12-08",
+      "durationMinutes": 30,
+      "loggedMinutes": 0,
+      "priority": "medium",
+      "completed": true,
+      "source": "manual",
+      "checklist": [
+        {
+          "id": "chk-6",
+          "label": "Read class summary note",
+          "done": true
+        },
+        {
+          "id": "chk-7",
+          "label": "Verify F = ma unit conversions",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    }
+  ],
+  "testAttempts": [],
+  "sprints": [
+    {
+      "id": "sprint-seed-spanish",
+      "category": "language",
+      "targetName": "Spanish (A1 Foundations)",
+      "goalStatement": "Hold basic everyday campus & travel conversations in 7 days",
+      "startDate": "2026-12-03",
+      "totalDays": 7,
+      "dailyMinutes": 20,
+      "days": [
+        {
+          "day": 1,
+          "title": "Day 1: Core greetings, pronunciation & vowel sounds",
+          "focusArea": "Core greetings, pronunciation & vowel sounds",
+          "practicePrompt": "Practice saying 5 greetings aloud and review the 5 starter flashcards.",
+          "completed": false,
+          "microTasks": [
+            {
+              "id": "sp-1",
+              "label": "Warm-up vowel sounds (5m)",
+              "done": true
+            },
+            {
+              "id": "sp-2",
+              "label": "Learn Hola, Buenos días, Gracias, Por favor (10m)",
+              "done": false
+            },
+            {
+              "id": "sp-3",
+              "label": "Flip all 5 flashcards without peeking (5m)",
+              "done": false
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Day 2: Essential nouns, articles (el/la) & numbers 1–20",
+          "focusArea": "Essential nouns, articles (el/la) & numbers 1–20",
+          "practicePrompt": "Label 5 items on your study desk with el/la in Spanish.",
+          "completed": false,
+          "microTasks": [
+            {
+              "id": "sp-4",
+              "label": "Review Day 1 greetings (5m)",
+              "done": false
+            },
+            {
+              "id": "sp-5",
+              "label": "Practice el/la noun gender rules (10m)",
+              "done": false
+            },
+            {
+              "id": "sp-6",
+              "label": "Recall check 1–20 numbers (5m)",
+              "done": false
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Day 3: Checkpoint & Active Recall",
+          "focusArea": "Present-tense regular verbs (-ar, -er, -ir)",
+          "practicePrompt": "Write 3 short sentences about your study routine in Spanish.",
+          "completed": false,
+          "microTasks": [
+            {
+              "id": "sp-7",
+              "label": "Warm-up flashcards (5m)",
+              "done": false
+            },
+            {
+              "id": "sp-8",
+              "label": "Conjugate hablar, comer, vivir (10m)",
+              "done": false
+            },
+            {
+              "id": "sp-9",
+              "label": "Self-test without notes (5m)",
+              "done": false
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-s1",
+          "front": "Buenos días / Buenas tardes",
+          "back": "Good morning / Good afternoon",
+          "example": "¡Buenos días! ¿Cómo estás?",
+          "status": "learning"
+        },
+        {
+          "id": "fc-s2",
+          "front": "Necesito ayuda con...",
+          "back": "I need help with...",
+          "example": "Necesito ayuda con mi tarea.",
+          "status": "new"
+        },
+        {
+          "id": "fc-s3",
+          "front": "¿Dónde está la biblioteca?",
+          "back": "Where is the library?",
+          "example": "Perdón, ¿dónde está la biblioteca?",
+          "status": "new"
+        },
+        {
+          "id": "fc-s4",
+          "front": "Estoy aprendiendo español",
+          "back": "I am learning Spanish",
+          "example": "Estoy aprendiendo español cada día.",
+          "status": "new"
+        }
+      ],
+      "createdAt": "2026-12-03T15:46:52.486Z"
+    }
+  ],
+  "settings": {
+    "aiProvider": "local",
+    "apiKey": "",
+    "pomodoroMinutes": 25,
+    "breakMinutes": 5,
+    "soundEnabled": true
+  }
+}
